@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project large files
+*.tflite
+*.task
+focus_session.mp4
+
+# PyInstaller / Build
+build/
+build_tmp/
+dist/
+Locked In AI.app/
+*.spec
+
+# Env & Misc
+.env
+.DS_Store
